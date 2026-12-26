@@ -1,5 +1,5 @@
 # Hangman Game
-A text-based Hangman game built in Python for the CodeAlpha internship.
+A text-based Hangman game built in Python.
 ## How to run
 python hangman.py
 ## Rules
